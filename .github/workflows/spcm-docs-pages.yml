@@ -7,7 +7,6 @@ on:
 
 env:
   PDOC_ALLOW_EXEC: 1
-  SPCM_NO_DLL: 1
 
 jobs:
   build-docs:
